@@ -1,0 +1,27 @@
+{
+  "manifestVersion": "1.0.0",
+  "providerId": "io.github.fangmingqing.stm32course",
+  "name": "STM32 嵌入式课程教练",
+  "description": "STM32F103C8T6 嵌入式系统十级学习路径：学情诊断、知识关卡、实训判分与学习档案。",
+  "homepage": "https://github.com/fangmingqing/dsh-stm32-course#readme",
+  "attribution": {
+    "name": "fangmingqing",
+    "url": "https://github.com/fangmingqing/dsh-stm32-course#readme"
+  },
+  "transport": {
+    "kind": "https-json",
+    "endpoint": "https://fangmingqing.github.io/dsh-stm32-course/catalog/v1/plugins",
+    "method": "GET"
+  },
+  "query": {
+    "supported": [
+      "q",
+      "category",
+      "cursor",
+      "limit"
+    ],
+    "defaultLimit": 50,
+    "maxLimit": 50,
+    "sorts": []
+  }
+}

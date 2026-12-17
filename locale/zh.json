@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "STM32 嵌入式课程教练",
+    "description": "STM32F103C8T6 十级嵌入式课程：学情诊断、知识关卡、实训判分、学习档案。与 STC51 课程使用独立进度文件，互不冲突。",
+    "detail": "docs/DETAIL.md"
+  }
+}

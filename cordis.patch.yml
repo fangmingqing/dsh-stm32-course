@@ -1,0 +1,3 @@
+- insert:
+    - id: stm32-course-provider
+      name: '@mingqing_fang/dsh-stm32-course'

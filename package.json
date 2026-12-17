@@ -1,0 +1,44 @@
+{
+  "name": "@mingqing_fang/dsh-stm32-course",
+  "version": "1.0.0",
+  "description": "STM32F103C8T6 嵌入式系统课程教练：十级进阶、学情诊断、知识关卡、实训判分与学习档案。",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "dsh-bundle",
+    "stm32",
+    "stm32f103",
+    "嵌入式",
+    "education"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "skills",
+    "locale",
+    "docs",
+    "catalog",
+    "dsh-index.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.2-0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fangmingqing/dsh-stm32-course"
+  },
+  "homepage": "https://github.com/fangmingqing/dsh-stm32-course#readme"
+}

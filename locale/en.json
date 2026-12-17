@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "STM32 embedded course coach",
+    "description": "A ten-level STM32F103C8T6 course path with diagnostics, knowledge gates, lab grading, and a learning record. Uses its own progress file, separate from the STC51 course.",
+    "detail": "docs/DETAIL.md"
+  }
+}

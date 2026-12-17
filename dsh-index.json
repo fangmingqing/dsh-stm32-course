@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "title": "STM32 嵌入式课程教练",
+  "description": "STM32F103C8T6 十级课程：学情诊断、知识关卡、实训判分与学习档案。",
+  "metadata": {
+    "categories": {
+      "skill": {
+        "title": {
+          "zh": "技能包",
+          "en": "Skills"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "@mingqing_fang/dsh-stm32-course",
+      "title": "STM32 嵌入式课程教练",
+      "description": {
+        "zh": "十级 STM32F103C8T6 课程教练：学情诊断、知识关卡、实训判分、学习档案，与 STC51 课程进度互不冲突。",
+        "en": "A ten-level STM32F103C8T6 course coach with diagnostics, knowledge gates, lab grading and progress record, separate from the STC51 course."
+      },
+      "homepage": "https://github.com/fangmingqing/dsh-stm32-course",
+      "repository": {
+        "url": "https://github.com/fangmingqing/dsh-stm32-course"
+      },
+      "metadata": {
+        "category": "skill",
+        "keywords": [
+          "STM32",
+          "STM32F103C8T6",
+          "嵌入式"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797467389,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-0"
+          }
+        }
+      ]
+    }
+  ]
+}
